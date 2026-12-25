@@ -30,6 +30,19 @@
 | 7 | grandma, the garden you planted behind the blue house is blooming again and i keep meaning to tell you before i remember there's no number to send this to anymore. | 163 | Tender, familiar shape |
 | 8 | dad, i'm sorry i watched your name light up my phone that tuesday and let it ring out thinking we'd talk sunday like always, because now all i have is four seconds of you breathing on voicemail. | 194 | **Chosen** — sharpest moment + twist |
 
+## Revision notes
+
+A later pass drafted four fresh alternatives and kept the original only because none was clearly stronger:
+
+| Alternative | Chars | Why it lost |
+|-------------|-------|-------------|
+| dad, i saw your name light up that tuesday and let it ring because sunday was our day, and now i replay four seconds of your breathing on voicemail like it's a conversation. | 173 | More literary, but drops the explicit apology and the guilty deliberateness of "watched" |
+| dad, please call again on tuesday so i can pick up this time instead of saving four seconds of your breathing on voicemail and calling it all i have left of you. | 161 | The impossible plea feels staged, less like a real text |
+| mom, i still set two mugs out on sunday mornings before i remember your chair is empty and the tea you liked is going stale in the tin you labeled in pencil. | 157 | Tender, but a familiar grief shape |
+| hey, i drove past the exit for your town tonight and almost turned off just to tell you i was wrong about leaving, but i kept driving like i always do. | 151 | Relatable, but generic ex-regret with lower stakes |
+
+The kept line (194 chars) wins on the combination: a deliberate, guilty moment, a standing routine that made ignoring the call feel safe, and the voicemail-breathing image saved for the final clause.
+
 ## Run
 
 ```bash
